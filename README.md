@@ -1,6 +1,6 @@
 # Relay for Android
 
-Relay is a native employee social app built with Kotlin, Jetpack Compose, Media3 and Coil. An optional Node.js and SQLite server supports a small, private pilot. The Android app requires Android 8.0 (API 26) or later.
+Relay lets coworkers share updates, explore posts by city and schedule messages across time zones. You can try it offline with sample posts and conversations.
 
 <p>
   <img src="docs/screens/feed.png" alt="Relay home feed" width="30%">
@@ -22,6 +22,8 @@ The demo opens directly on a fictional feed. The **Demo** badge opens settings. 
 - In **Messages**, tap the clock beside the text box to schedule a message. Check both local times, then tap send. Scheduled messages can be cancelled before delivery. The demo has no live recipients.
 
 ## Build
+
+Relay uses Kotlin, Jetpack Compose, Media3 and Coil. The app requires Android 8.0 (API 26) or later. An optional Node.js and SQLite server supports a small, private pilot.
 
 Install JDK 17, Android SDK Platform 36 and Build Tools 35.0.0. Point `ANDROID_HOME` or an untracked `local.properties` file at the SDK. Open the project in Android Studio or run the Gradle wrapper.
 
